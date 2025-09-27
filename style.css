@@ -1,0 +1,763 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main {
+    margin: 0 auto;
+    max-width: 1446px;
+    width: 100%;
+}
+
+.wrapper {
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 55px 157px;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    color: rgba(54, 56, 83, 1);
+}
+
+header nav a {
+    color: inherit;
+    font-family: Rubik;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-decoration: none;
+}
+
+header nav a.active {
+    color: #ff7a50;
+}
+
+header nav button {
+    width: 120px;
+    height: 50.41px;
+    background: #ff7a50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    box-shadow: 0 10px 20px #ff795054;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 55px 157px;
+    backdrop-filter: blur(777px);
+    background: linear-gradient(133.91deg, rgba(239, 239, 239, 0), rgba(239, 239, 239, 0.2) 100%);
+}
+
+.container .right,
+.container .left {
+    width: 50%;
+}
+
+.container .left h1 {
+    font-family: Rubik;
+    font-size: 66px;
+    font-weight: 500;
+    line-height: 78px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.container .left h1 span {
+    color: #ff7a50;
+}
+
+.container .left p {
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+    margin-top: 22px;
+}
+
+.container .left .left_buttons {
+    margin-top: 44px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.container .left .left_buttons button {
+    width: 163px;
+    height: 50.41px;
+    border-radius: 5px;
+    background: #ff7a50;
+    color: #fff;
+    border: none;
+    font-size: 18px;
+    box-shadow: 0 10px 20px #ff795054;
+}
+
+.container .left_buttons a {
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    text-decoration-line: underline;
+}
+
+.container .right img {
+    width: 689px;
+    height: 681px;
+}
+
+.category {
+    width: 100%;
+    height: 560px;
+    margin-top: 285px;
+    background-color: #f3ecec;
+}
+
+.category>img {
+    margin: 0px 564px 0px 506px;
+    font-family: Rubik;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 43px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.icons {
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 40px 0px 40px 0px;
+}
+
+.icons .rectangle-active {
+    width: 210px;
+    height: 70px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.12);
+    background: rgba(255, 122, 80, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.icons .rectangle-active p {
+    /* Burger */
+    width: 64px;
+    height: 24px;
+    color: rgba(255, 255, 255, 1);
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.icons .rectangle {
+    width: 210px;
+    height: 70px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.burgers {
+    width: 100%;
+    height: 279px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+}
+
+.burger {
+    width: 208px;
+    height: 279px;
+    background-color: #fff;
+    padding: 0px 22px;
+    border-radius: 12px;
+    background: rgb(255, 255, 255);
+    text-align: center;
+    box-shadow: 10px 10px 10px color(srgb red green blue);
+}
+
+.burger1 {
+    width: 144px;
+    height: 144px;
+    margin: 0px 0px 27.7px 12px;
+}
+
+.stars {
+    width: 144px;
+    height: 19.77px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+    gap: 3px;
+}
+
+.burger p {
+    width: 175px;
+    height: 18px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.burger h5 {
+    width: 50px;
+    height: 18px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: 0%;
+    margin: 10px 60px 0px 58px;
+    text-align: center;
+}
+
+.burger button {
+    width: 106px;
+    height: 32px;
+    border-radius: 2px;
+    border: none;
+    background-color: rgba(255, 122, 80, 1);
+    color: rgba(255, 255, 255, 1);
+    margin-top: 11px;
+}
+
+.burger2 {
+    width: 208px;
+    height: 279px;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 1);
+    padding: 0px 15px;
+    text-align: center;
+}
+
+.burger3 {
+    width: 144px;
+    height: 144px;
+    box-sizing: border-box;
+    margin: 0px 0px 27.7px 12px;
+}
+
+.burger2 button {
+    width: 106px;
+    height: 32px;
+    border-radius: 2px;
+    border: none;
+    background-color: rgba(255, 122, 80, 1);
+    color: rgba(255, 255, 255, 1);
+    margin-top: 11px
+}
+
+.burger2 p {
+    width: 175px;
+    height: 18px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 18px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.burger2 h5 {
+    width: 50px;
+    height: 18px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: 0%;
+    margin: 10px 60px 0px 58px;
+}
+
+.burgers :nth-child(2) .burger1>img {
+    width: 119.99px;
+    height: 110.15px;
+    transform: rotate(-5.00deg);
+    margin: 10px 0px 20px;
+}
+
+.burger {
+    text-align: center;
+}
+
+.arrow {
+    width: 208px;
+    height: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 40px 658px;
+}
+
+.food {
+    width: 100%;
+    height: 723px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 137px;
+}
+
+.diller {
+    width: 626px;
+    height: 723px;
+
+}
+
+.see-more {
+    width: 449px;
+    height: 497px;
+}
+
+.see-more h1 {
+    width: 384px;
+    height: 100px;
+    font-family: Rubik;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 50px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.see-more h1 span {
+    color: rgba(255, 122, 80, 1);
+}
+
+.see-more p {
+    width: 449px;
+    height: 103px;
+    opacity: 0.9;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.see-more .circle1 {
+    background: linear-gradient(91.75deg, rgba(249, 148, 98, 1), rgba(249, 148, 98, 0.65) 100%);
+    opacity: 0.35;
+    position: relative;
+    left: -20px;
+    top: -8px;
+    border-radius: 100%;
+}
+
+.see-more .circle2 {
+    background: linear-gradient(91.75deg, rgba(71, 194, 255, 1), rgba(99.45885467529297, 202.72447204589844, 253.9375, 1) 100%);
+    opacity: 0.15;
+    position: relative;
+    left: -20px;
+    top: -8px;
+    border-radius: 100%;
+}
+
+.see-more .circle3 {
+    background: linear-gradient(91.75deg, rgba(255, 112, 112, 1), rgba(255, 112, 112, 0.65) 100%);
+    opacity: 0.15;
+    position: relative;
+    left: -20px;
+    top: -8px;
+    border-radius: 100%;
+}
+
+.delivery {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.see-more .delivery>p {
+    width: 328px;
+    height: 30px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+    margin: 0px 0px 0px 20px;
+}
+
+.man {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.man p {
+    width: 328px;
+    height: 30px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+    margin: 0px 0px 0px 23px;
+}
+
+.shop {
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.shop p {
+    width: 328px;
+    height: 30px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+    margin: 0px 0px 0px 23px;
+}
+
+.see {
+    width: 176px;
+    height: 88px;
+    border-radius: 30px 30px 1px 30px;
+    position: relative;
+    left: -27px;
+    top: 30px;
+}
+
+.restaurant {
+    width: 100%;
+    height: 957px;
+    backdrop-filter: blur(777px);
+    background-color: #e3dddd;
+}
+
+.restaurant h1 {
+    width: 360px;
+    height: 30px;
+    font-family: Rubik;
+    font-size: 36px;
+    font-weight: 500;
+    margin: 0px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin: 40px 564px 40px 522px;
+}
+
+.restaurant h1 span {
+    color: rgba(255, 122, 80, 1);
+}
+
+.pizzas {
+    width: 100%;
+    height: 417px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 43px;
+    margin: 30px 0px;
+}
+
+.pizza {
+    width: 361px;
+    height: 417px;
+    border-radius: 53px 5px 53px 5px;
+    background: rgba(255, 255, 255, 1);
+    position: relative;
+}
+
+.pizza h1 {
+    width: 226px;
+    height: 30px;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin: 22px 0px 0px 20px;
+}
+
+.pizza p {
+    width: 273px;
+    height: 30px;
+    opacity: 0.9;
+}
+
+.pizza p>img {
+    margin: 14px 0px 0px 20px;
+}
+
+.pizza .smaller {
+    position: relative;
+    bottom: 45px;
+    left: 160px;
+}
+
+.pizza .small {
+    position: relative;
+    left: 230px;
+    bottom: 25px;
+}
+
+.mobile-app {
+    width: 100%;
+    height: 780px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e3dddd;
+}
+
+.download {
+    width: 523px;
+    height: 224px;
+}
+
+.download h2 {
+    width: 454px;
+    height: 50px;
+    font-family: Rubik;
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 50px;
+    letter-spacing: 0%;
+    text-align: left;
+    text-transform: capitalize;
+    margin: 38px 0px;
+}
+
+.download h2 span {
+    color: rgba(255, 122, 80, 1);
+}
+
+.download p {
+    width: 538px;
+    height: 94px;
+    opacity: 0.9;
+    color: rgba(54, 56, 83, 1);
+    font-family: Rubik;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.apps {
+width: 214.53px;
+height: 464.22px;
+    display: flex;
+    align-items: start;
+    justify-content: start;
+    gap: 35px;
+    margin-top: 40px;
+}
+.our-client {
+    width: 100%;
+    height: 800px;
+    text-align: center;
+    background-color: #e3dddd;
+}
+.client {
+    width: 100%;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.client .client-saying {
+    width: 661px;
+    height: 358px;
+    text-align: start;
+}
+.client-saying p {
+width: 573px;
+height: 206px;
+color: rgba(54, 56, 83, 1);
+font-family: Rubik;
+font-size: 20px;
+font-weight: 400;
+line-height: 45px;
+letter-spacing: 0.5px;
+text-align: start;
+margin:-63px 0px 0px 50px;
+}
+.client-saying .vergul {
+    position: relative;
+    left: 620px;
+bottom: 30px;
+color: rgba(221, 221, 221, 1);
+font-family: Nunito;
+font-size: 80px;
+font-weight: 400;
+line-height: 109px;
+letter-spacing: 0.5px;
+text-align: left;
+}
+.client-saying h1 {
+width: 120px;
+height: 24px;
+color: rgba(255, 122, 80, 1);
+font-family: Rubik;
+font-size: 20px;
+font-weight: 500;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: left;
+margin:0px 0px 70px 50px;
+}
+.our-client h1 span {
+    color: rgba(255, 122, 80, 1);
+}
+.client-saying .food-lover {
+width: 78px;
+height: 17px;
+color: rgba(170, 170, 170, 1);
+font-family: Rubik;
+font-size: 14px;
+font-weight: 400;
+line-height: 17px;
+letter-spacing: 0%;
+text-align: left;
+}
+.client-saying .next {
+width: 32px;
+height: 32px;
+color: rgba(123, 123, 123, 1);
+position: relative;
+bottom: 40px;
+left: 500px;
+}
+.client-saying .next1 {
+width: 32px;
+height: 32px;
+color: rgba(123, 123, 123, 1);
+position: relative;
+bottom: 40px;
+left: 560px;
+}
+.subscribe {
+    width: 100%;
+    height: 317px; 
+    background-image:url(./assets/Subsc.png);
+    background-repeat: no-repeat;
+    margin: 0px 170px;
+}
+.efood {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 99px;
+    background-color: #e3dddd;
+}
+.contact {
+    width: 200px;
+    height: 245px;
+}
+.contact p {
+width: 150px;
+height: 32px;
+color: rgba(55, 56, 61, 1);
+font-family: DM Sans;
+font-size: 15px;
+font-weight: 400;
+line-height: 32px;
+letter-spacing: 0%;
+
+margin: 10px 0px;
+}
+.contact p img {
+    margin-right: 3px;
+}
+.data {
+    width: 156px;
+    height: 245px;
+}
+.data p {
+width: 122px;
+height: 245px;
+color: rgba(55, 56, 61, 1);
+font-family: Rubik;
+font-size: 18px;
+font-weight: 400;
+line-height: 49px;
+letter-spacing: 1%;
+text-align: left;
+}
+.efood :nth-child(3) {
+    width: 200px;
+}
